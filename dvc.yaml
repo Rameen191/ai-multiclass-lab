@@ -1,0 +1,14 @@
+stages:
+  train:
+    cmd: python main.py
+    deps:
+      - data/raw/DryBeanDataset.csv
+      - src/config.py
+      - src/preprocessing.py
+      - src/train.py
+      - src/evaluate.py
+      - src/utils.py
+      - main.py
+    outs:
+      - models/random_forest.pkl
+      - models/adaboost.pkl
